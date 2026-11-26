@@ -1,8 +1,8 @@
 # 26 November 2026 World News in One Image
 
-![Bounty](https://make.fun/c/news-image-20261126/badge.svg)
-![Entries](https://make.fun/c/news-image-20261126/badge/entries.svg)
-![Prize](https://make.fun/c/news-image-20261126/badge/prize.svg)
+[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![rank](https://make.fun/badge/news-image-20261126/FiluFafayo/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![reward](https://make.fun/badge/news-image-20261126/FiluFafayo/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 A dense one-page newspaper front page that sums up Thursday 26 November 2026 in
 a single 1024×1024 image: a masthead with the date, a UTC timeline of the day's
@@ -15,7 +15,7 @@ and a CONFIRMED / OFFICIAL / REPORTED badge. A footer date check lists the
 stories deliberately left out because they happened on an earlier day or have
 not happened yet.
 
-Bounty: https://make.fun/c/news-image-20261126
+Bounty: https://make.fun/bounty/news-image-20261126
 
 ## How it works
 
